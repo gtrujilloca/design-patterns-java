@@ -1,7 +1,7 @@
 package factoryMethod.problem;
 
 public class Enemy {
-  private String name;
+  private final String name;
 
   public Enemy(String name) {
     this.name = name;
